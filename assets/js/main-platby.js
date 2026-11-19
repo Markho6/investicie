@@ -20,7 +20,7 @@ const payments = [
     { amount: 20,    name: 'Raiffeisen - sporenie na rezervu', info: 'trvalý príkaz', dayRule: 'curr', day: 14 },
     // { amount: 0,     name: 'Skylink',                        info: '–',              dayRule: 'curr', day: 15 },
     { amount: 32,    name: 'Allianz - Marek',                  info: 'trvalý príkaz', dayRule: 'curr', day: 25 },
-    { amount: 69.26, name: 'Greenlogy',                      info: 'trvalý príkaz', dayRule: 'curr', day: 25 },
+    { amount: 77.30, name: 'Greenlogy',                      info: 'trvalý príkaz', dayRule: 'curr', day: 25 },
     { amount: 20.74,    name: 'NN - Katka',                       info: 'trvalý príkaz', dayRule: 'curr', day: 29 },
     { amount: 29.31, name: 'NN - Marek',                       info: 'trvalý príkaz', dayRule: 'curr', day: 29 }
 ];
